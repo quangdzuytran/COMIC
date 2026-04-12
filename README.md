@@ -20,6 +20,10 @@ To run experiments on all benchmarks, use the [```run.sh```](run.sh) file.
 
 To see all available configurations for each experiment, run the python file with ```-h``` or ```--help```.
 
+## Acknowledgments
+
+The implementation of the [```compression.py```](src/methods/modules/COMIC/compression.py), [```bayesian_layers.py```](src/methods/modules/COMIC/bayesian_layers.py), and [```bayesian_net.py```](src/methods/modules/COMIC/bayesian_net.py) files are based on the [KarenUllrich/Tutorial_BayesianCompressionForDL](https://github.com/KarenUllrich/Tutorial_BayesianCompressionForDL) repository.
+
 ## Citation
 If you find our code helpful, please cite us as:
 ```
