@@ -1,0 +1,62 @@
+exp_name: run
+
+data:
+  generator: load_dataset
+  grid:
+    dataset: ANLSMN_pairs
+    model: AN
+    pair_id: !range 1..100
+
+methods:
+  COMIC:
+    normalize: standard
+    marginal_model: std_normal
+    conditional_model: bnn_regressor
+    num_random_restarts: 1
+    seed: 42
+    test_size: null
+    model_params:
+      hidden_dims_cfg: 50
+      activation: Tanh
+      prior: N
+      last_layer_only: False
+      prior_type_weight: group
+      prior_type_bias: scalar
+      prior_type_weight_logvar: eye
+      learnable_prior_weight: True
+      learnable_prior_bias: False
+      device: cpu
+      use_double: False
+      sample_bnn_posterior: True
+      num_train_mc_samples: 1
+      num_valid_mc_samples: 10
+      verbose: False
+    train_params:
+      max_epochs: 2500
+      wup_epochs: 250
+      early_stopping: False
+      batch_size: null
+      lr: 1.e-2
+      min_lr: 1.e-6
+      max_params_loss_wt: 1.0
+      save_checkpoints: False
+      ckpt_dir: null
+      load_best: False
+      pretrn_mode: map
+      pretrn_train_params:
+        max_epochs: 2500
+        wup_epochs: 250
+        early_stopping: False
+        batch_size: null
+        lr: 1.e-2
+        min_lr: 1.e-6
+        max_params_loss_wt: 1.0
+        save_checkpoints: False
+        ckpt_dir: null
+        load_best: False
+      opt_priors_in_pretrn: True
+      opt_means_aft_pretrn: True
+      opt_priors_aft_pretrn: False
+    num_mc_samples: 10
+    bnn_prune: False
+    verbose: False
