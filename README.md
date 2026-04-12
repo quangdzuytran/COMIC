@@ -23,7 +23,7 @@ To see all available configurations for each experiment, run the python file wit
 ## Acknowledgments
 
 - The implementation of the [```compression.py```](src/methods/modules/COMIC/compression.py), [```bayesian_layers.py```](src/methods/modules/COMIC/bayesian_layers.py), and [```bayesian_net.py```](src/methods/modules/COMIC/bayesian_net.py) files are based on the [KarenUllrich/Tutorial_BayesianCompressionForDL](https://github.com/KarenUllrich/Tutorial_BayesianCompressionForDL) repository.
-- The experiment helper functions in [```exps.py```](src/utils/exps.py) and [```misc.py```](src/utils/misc.py) are provided by [Bao Duong](https://github.com/baosws).
+- The experiment helper functions in [```exps.py```](src/utils/exps.py) and [```misc.py```](src/utils/misc.py) are implemented by [Bao Duong](https://github.com/baosws).
 
 ## Citation
 If you find our code helpful, please cite us as:
